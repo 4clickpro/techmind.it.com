@@ -67,113 +67,110 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Inter', sans-serif; background: #050912; color: #e0e0e0; }
+        body { font-family: 'Inter', sans-serif; background: #ffffff; color: #1f2937; }
         .hero-font { font-family: 'Orbitron', sans-serif; }
-        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
-        .gradient-text { background: linear-gradient(90deg, #007bff, #00d4ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .tm-aeo-hero { position: relative; isolation: isolate; overflow: hidden; background:
-            radial-gradient(ellipse at 75% 30%, rgba(0,148,255,.26), transparent 46%),
-            radial-gradient(ellipse at 15% 80%, rgba(220,38,38,.16), transparent 48%),
-            linear-gradient(135deg,#040814 0%,#0b1930 50%,#06070e 100%); }
-        .tm-aeo-hero h1 { text-shadow: 0 8px 40px rgba(0,0,0,.8); }
+        .glass { background: #ffffff; border: 1px solid #e5e7eb; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+        .gradient-text { background: linear-gradient(90deg, #1a73e8, #0d47a1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .google-wordmark { font-family: 'Inter', system-ui, sans-serif; font-weight: 500; font-size: 1.5rem; line-height: 2rem; letter-spacing: -.5px; }
+        .tm-aeo-hero { position: relative; isolation: isolate; overflow: hidden; background: #ffffff; }
     </style>
 </head>
 <body class="overflow-x-hidden">
-<div style="background:#123a38;color:#fff;text-align:center;padding:10px 16px;font:600 16px/1.5 system-ui,sans-serif">Contact TechMind Solutions: <a href="mailto:techmind@muse.ai" style="color:#8eebc7;text-decoration:underline">techmind@muse.ai</a></div>
+<div style="background:#ffffff;color:#1f2937;text-align:center;padding:10px 16px;font:600 16px/1.5 system-ui,sans-serif;border-bottom:1px solid #e5e7eb">Contact TechMind Solutions: <a href="mailto:techmind@muse.ai" style="color:#1a73e8;text-decoration:underline">techmind@muse.ai</a></div>
     <!-- Navbar -->
     <nav class="p-6 flex justify-between items-center glass sticky top-0 z-50">
-        <a href="/" class="hero-font text-2xl font-bold gradient-text">TECHMIND.IT.COM</a>
+        <a href="/" class="google-wordmark"><span style="color:#4285F4">T</span><span style="color:#EA4335">e</span><span style="color:#FBBC05">c</span><span style="color:#4285F4">h</span><span style="color:#34A853">M</span><span style="color:#EA4335">i</span><span style="color:#FBBC05">n</span><span style="color:#4285F4">d</span><span style="color:#5f6368">.it.com</span></a>
         <div class="space-x-6">
-            <a href="/aeo-agency/" class="hover:text-blue-400 font-semibold" aria-current="page">AEO Agency</a><a href="#audit" class="hover:text-blue-400">AI Visibility Audit</a><a href="/aeo-agency/referral/" class="hover:text-blue-400">Refer a Business</a>
-            <a href="/directory.html" class="hover:text-blue-400">AI Tools Directory</a><a href="/blog/" class="hover:text-blue-400">Blog</a>
-            <a href="/directory.html#sponsorships" class="hover:text-blue-400">Sponsor TechMind</a>
-            <a href="/#assistant-preview" class="hover:text-blue-400">Agents</a>
-            <a href="/#directory" class="hover:text-blue-400">Sales &amp; Marketing Director</a>
-            <a href="/businessloan.space/" class="hover:text-blue-400">Business Loan Spaces</a><a href="/packages.html#inquiry" class="hover:text-blue-400">Consultation</a>
+            <a href="/aeo-agency/" class="hover:text-blue-700 font-semibold" aria-current="page">AEO Agency</a><a href="#audit" class="hover:text-blue-700">AI Visibility Audit</a><a href="/aeo-agency/referral/" class="hover:text-blue-700">Refer a Business</a>
+            <a href="/directory.html" class="hover:text-blue-700">AI Tools Directory</a><a href="/blog/" class="hover:text-blue-700">Blog</a>
+            <a href="/directory.html#sponsorships" class="hover:text-blue-700">Sponsor TechMind</a>
+            <a href="/#assistant-preview" class="hover:text-blue-700">Agents</a>
+            <a href="/#directory" class="hover:text-blue-700">Sales &amp; Marketing Director</a>
+            <a href="/businessloan.space/" class="hover:text-blue-700">Business Loan Spaces</a><a href="/packages.html#inquiry" class="hover:text-blue-700">Consultation</a>
             <button onclick="window.location.href='/packages.html#inquiry'" class="bg-blue-600 px-6 py-2 rounded-full hover:bg-blue-700 transition">Book a Strategy Call</button>
         </div>
     </nav>
 
     <!-- Hero -->
     <section id="top" class="tm-aeo-hero text-center px-6 pt-20 pb-16" aria-labelledby="page-title">
-        <p class="text-blue-300 uppercase tracking-wide text-sm mb-4">TechMind AEO Agency</p>
+        <p class="text-blue-700 uppercase tracking-wide text-sm mb-4">TechMind AEO Agency</p>
         <h1 id="page-title" class="hero-font text-4xl md:text-6xl mb-6">Get found, cited and recommended<br><span class="gradient-text">by AI answers</span></h1>
-        <p class="text-gray-300 text-lg md:text-xl max-w-3xl mx-auto mb-8">We help businesses get found, cited and recommended by ChatGPT, Claude, Grok, Perplexity, Gemini and Google AI answers. Start with an AI Visibility Audit: free for the first 10 businesses, then $99.</p>
-        <div class="flex items-center justify-center gap-4 flex-wrap"><a href="/packages.html#inquiry" class="bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-4 rounded-lg text-lg shadow-lg shadow-red-600/40">Get Your Free AI Visibility Audit</a><a href="mailto:techmind@muse.ai" class="border border-gray-500 hover:border-blue-400 text-white font-bold px-8 py-4 rounded-lg text-lg">Email techmind@muse.ai</a></div>
+        <p class="text-gray-700 text-lg md:text-xl max-w-3xl mx-auto mb-8">We help businesses get found, cited and recommended by ChatGPT, Claude, Grok, Perplexity, Gemini and Google AI answers. Start with an AI Visibility Audit: free for the first 10 businesses, then $99.</p>
+        <div class="flex items-center justify-center gap-4 flex-wrap"><a href="/packages.html#inquiry" class="bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-4 rounded-lg text-lg shadow-lg shadow-red-600/40">Get Your Free AI Visibility Audit</a><a href="mailto:techmind@muse.ai" class="border border-gray-300 hover:border-blue-400 text-gray-900 font-bold px-8 py-4 rounded-lg text-lg">Email techmind@muse.ai</a></div>
     </section>
 
     <!-- What it does / who it's for -->
     <section id="who" class="py-14 px-6 max-w-6xl mx-auto" aria-labelledby="who-title"><h2 id="who-title" class="hero-font text-3xl text-center mb-5">What we do and who it&rsquo;s for</h2>
     <div class="grid md:grid-cols-2 gap-4">
-      <div class="glass rounded-xl p-6"><h3 class="text-xl font-bold mb-3">What we do</h3><p class="text-gray-300">We find out how AI engines currently describe your business, who they recommend instead of you, and why. Then we fix what is holding you back: crawler access, structured data, answer-first content and the facts AI engines rely on, so you are easier to find, cite and recommend.</p></div>
-      <div class="glass rounded-xl p-6"><h3 class="text-xl font-bold mb-3">Who it&rsquo;s for</h3><ul class="text-gray-300 list-disc pl-5 space-y-2"><li>Local and service businesses whose customers ask AI for a recommendation</li><li>B2B companies and consultants whose buyers research with AI before they call</li><li>Online stores and software products that want to show up when AI compares options</li><li>Any business with a website that wants to know what AI says about it</li></ul></div>
+      <div class="glass rounded-xl p-6"><h3 class="text-xl font-bold mb-3">What we do</h3><p class="text-gray-700">We find out how AI engines currently describe your business, who they recommend instead of you, and why. Then we fix what is holding you back: crawler access, structured data, answer-first content and the facts AI engines rely on, so you are easier to find, cite and recommend.</p></div>
+      <div class="glass rounded-xl p-6"><h3 class="text-xl font-bold mb-3">Who it&rsquo;s for</h3><ul class="text-gray-700 list-disc pl-5 space-y-2"><li>Local and service businesses whose customers ask AI for a recommendation</li><li>B2B companies and consultants whose buyers research with AI before they call</li><li>Online stores and software products that want to show up when AI compares options</li><li>Any business with a website that wants to know what AI says about it</li></ul></div>
     </div></section>
 
     <!-- The problem -->
     <section id="problem" class="py-14 px-6 max-w-6xl mx-auto" aria-labelledby="problem-title"><h2 id="problem-title" class="hero-font text-3xl text-center mb-5">The problem</h2>
-    <div class="glass rounded-xl p-6 max-w-3xl mx-auto"><p class="text-gray-300 text-lg mb-3">Buyers now ask AI engines like ChatGPT, Claude, Grok, Perplexity and Gemini, and read Google&rsquo;s AI answers, before they ever visit a website.</p><p class="text-gray-300 text-lg mb-3">Those engines give a short answer and name a few businesses. If they don&rsquo;t know you, describe you wrongly, or can&rsquo;t read your site, they recommend your competitors instead.</p><p class="text-gray-300 text-lg">Most businesses have never checked what AI says about them. The AI Visibility Audit shows you.</p></div></section>
+    <div class="glass rounded-xl p-6 max-w-3xl mx-auto"><p class="text-gray-700 text-lg mb-3">Buyers now ask AI engines like ChatGPT, Claude, Grok, Perplexity and Gemini, and read Google&rsquo;s AI answers, before they ever visit a website.</p><p class="text-gray-700 text-lg mb-3">Those engines give a short answer and name a few businesses. If they don&rsquo;t know you, describe you wrongly, or can&rsquo;t read your site, they recommend your competitors instead.</p><p class="text-gray-700 text-lg">Most businesses have never checked what AI says about them. The AI Visibility Audit shows you.</p></div></section>
 
     <!-- AI Visibility Audit -->
     <section id="audit" class="py-14 px-6 max-w-6xl mx-auto scroll-mt-28" aria-labelledby="audit-title">
     <div class="glass rounded-2xl p-6 md:p-8 border border-amber-400/40"><span class="text-xs rounded-full bg-amber-400 text-black font-bold px-3 py-1">Start here</span>
       <h2 id="audit-title" class="hero-font text-3xl mt-4 mb-3">AI Visibility Audit</h2>
-      <p class="text-2xl text-white mb-2">Free for the first 10 businesses, then $99</p>
-      <p class="text-gray-300 mb-5">A snapshot of how AI engines describe and recommend your business. Delivered within 48 business hours. All we need is your website URL.</p>
+      <p class="text-2xl text-gray-900 mb-2">Free for the first 10 businesses, then $99</p>
+      <p class="text-gray-700 mb-5">A snapshot of how AI engines describe and recommend your business. Delivered within 48 business hours. All we need is your website URL.</p>
       <h3 class="text-xl font-bold mb-3">What&rsquo;s included</h3>
-      <ul class="text-gray-300 list-disc pl-5 space-y-2 mb-6"><li>How ChatGPT, Claude, Grok, Perplexity, Gemini and Google AI answers describe and recommend your business</li><li>Who they recommend instead of you</li><li>Verbatim answer evidence: the AI answers, word for word</li><li>A check of whether AI crawlers can read your site (robots.txt, sitemap, llms.txt and structured data)</li><li>Prioritized fixes, most important first</li><li>A 60-day plan you can follow yourself or hand to us</li></ul>
+      <ul class="text-gray-700 list-disc pl-5 space-y-2 mb-6"><li>How ChatGPT, Claude, Grok, Perplexity, Gemini and Google AI answers describe and recommend your business</li><li>Who they recommend instead of you</li><li>Verbatim answer evidence: the AI answers, word for word</li><li>A check of whether AI crawlers can read your site (robots.txt, sitemap, llms.txt and structured data)</li><li>Prioritized fixes, most important first</li><li>A 60-day plan you can follow yourself or hand to us</li></ul>
       <!-- PAYMENT_LINK_AUDIT: PayPal hosted payment link for the $99 AI Visibility Audit (added 2026-11-24). Replace here if the payment provider changes. -->
-      <div class="flex flex-wrap gap-3"><a id="buy-audit" data-payment-link="paypal" href="https://www.paypal.com/ncp/payment/2HVES7728FGKL" target="_blank" rel="noopener" class="bg-red-600 hover:bg-red-700 px-6 py-3 rounded-lg font-semibold">Buy Audit $99</a><a href="/packages.html#inquiry" class="border border-gray-500 hover:border-blue-400 px-6 py-3 rounded-lg">Request a free audit (first 10)</a><a href="mailto:techmind@muse.ai" class="border border-gray-500 hover:border-blue-400 px-6 py-3 rounded-lg">Email techmind@muse.ai</a></div>
-      <p class="text-xs text-gray-400 mt-3">Secure checkout via PayPal. After paying, reply to your receipt or email techmind@muse.ai with your website URL.</p>
+      <div class="flex flex-wrap gap-3"><a id="buy-audit" data-payment-link="paypal" href="https://www.paypal.com/ncp/payment/2HVES7728FGKL" target="_blank" rel="noopener" class="bg-red-600 hover:bg-red-700 px-6 py-3 rounded-lg font-semibold">Buy Audit $99</a><a href="/packages.html#inquiry" class="border border-gray-300 hover:border-blue-400 px-6 py-3 rounded-lg">Request a free audit (first 10)</a><a href="mailto:techmind@muse.ai" class="border border-gray-300 hover:border-blue-400 px-6 py-3 rounded-lg">Email techmind@muse.ai</a></div>
+      <p class="text-xs text-gray-600 mt-3">Secure checkout via PayPal. After paying, reply to your receipt or email techmind@muse.ai with your website URL.</p>
     </div></section>
 
     <!-- AEO Fix Sprint -->
     <section id="fix-sprint" class="py-14 px-6 max-w-6xl mx-auto scroll-mt-28" aria-labelledby="sprint-title">
-    <div class="glass rounded-2xl p-6 md:p-8 border border-blue-500/40"><span class="text-xs rounded-full border border-blue-400/60 text-blue-200 px-3 py-1">Done for you</span>
+    <div class="glass rounded-2xl p-6 md:p-8 border border-blue-500/40"><span class="text-xs rounded-full border border-blue-400/60 text-blue-700 px-3 py-1">Done for you</span>
       <h2 id="sprint-title" class="hero-font text-3xl mt-4 mb-3">AEO Fix Sprint</h2>
-      <p class="text-2xl text-white mb-2">$2,000</p>
-      <p class="text-gray-300 mb-5">A done-for-you sprint to improve how AI engines find, cite and recommend you, built from your audit findings.</p>
+      <p class="text-2xl text-gray-900 mb-2">$2,000</p>
+      <p class="text-gray-700 mb-5">A done-for-you sprint to improve how AI engines find, cite and recommend you, built from your audit findings.</p>
       <h3 class="text-xl font-bold mb-3">What we work on</h3>
-      <ul class="text-gray-300 list-disc pl-5 space-y-2 mb-6"><li>AI crawler access in robots.txt, plus your sitemap and llms.txt</li><li>Structured data / schema on your key pages</li><li>Answer-first pages that state the answer plainly</li><li>Fixing wrong or missing facts AI engines repeat about you</li><li>Re-testing the same questions and reporting real citations</li></ul>
-      <div class="rounded-xl border border-emerald-600 bg-gray-900 p-5 mb-6"><h3 class="text-lg font-bold text-white mb-2">60-day results guarantee or a full refund</h3><p class="text-gray-300">Before the sprint we agree on the AI-visibility metrics we will measure, using the questions from your audit. If those metrics don&rsquo;t improve measurably within 60 days, you get a full refund. It is a refund promise, not a guaranteed ranking or placement &mdash; the engines decide what they cite.</p></div>
+      <ul class="text-gray-700 list-disc pl-5 space-y-2 mb-6"><li>AI crawler access in robots.txt, plus your sitemap and llms.txt</li><li>Structured data / schema on your key pages</li><li>Answer-first pages that state the answer plainly</li><li>Fixing wrong or missing facts AI engines repeat about you</li><li>Re-testing the same questions and reporting real citations</li></ul>
+      <div class="rounded-xl border border-emerald-600 bg-white p-5 mb-6"><h3 class="text-lg font-bold text-gray-900 mb-2">60-day results guarantee or a full refund</h3><p class="text-gray-700">Before the sprint we agree on the AI-visibility metrics we will measure, using the questions from your audit. If those metrics don&rsquo;t improve measurably within 60 days, you get a full refund. It is a refund promise, not a guaranteed ranking or placement &mdash; the engines decide what they cite.</p></div>
       <!-- PAYMENT_LINK_SPRINT: PayPal hosted payment link for the $2,000 AEO Fix Sprint (added 2026-11-24). Replace here if the payment provider changes. -->
-      <div class="flex flex-wrap gap-3"><a id="buy-sprint" data-payment-link="paypal" href="https://www.paypal.com/ncp/payment/G26PXCVAQMYKY" target="_blank" rel="noopener" class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg font-semibold">Start Fix Sprint</a><a href="mailto:techmind@muse.ai" class="border border-gray-500 hover:border-blue-400 px-6 py-3 rounded-lg">Email techmind@muse.ai</a></div>
-      <p class="text-xs text-gray-400 mt-3">Secure checkout via PayPal. After paying, reply to your receipt or email techmind@muse.ai with your website URL.</p>
+      <div class="flex flex-wrap gap-3"><a id="buy-sprint" data-payment-link="paypal" href="https://www.paypal.com/ncp/payment/G26PXCVAQMYKY" target="_blank" rel="noopener" class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg font-semibold">Start Fix Sprint</a><a href="mailto:techmind@muse.ai" class="border border-gray-300 hover:border-blue-400 px-6 py-3 rounded-lg">Email techmind@muse.ai</a></div>
+      <p class="text-xs text-gray-600 mt-3">Secure checkout via PayPal. After paying, reply to your receipt or email techmind@muse.ai with your website URL.</p>
     </div></section>
 
     <!-- How it works -->
     <section id="how-it-works" class="py-14 px-6 max-w-6xl mx-auto" aria-labelledby="how-title"><h2 id="how-title" class="hero-font text-3xl text-center mb-5">How it works</h2>
     <ol class="grid md:grid-cols-3 gap-4 list-none">
-      <li class="glass rounded-xl p-6"><p class="text-blue-300 font-semibold mb-2">Step 1</p><h3 class="text-xl font-bold mb-2">Send your URL</h3><p class="text-gray-300">Use the consultation form or email techmind@muse.ai. Your website URL is all we need.</p></li>
-      <li class="glass rounded-xl p-6"><p class="text-blue-300 font-semibold mb-2">Step 2</p><h3 class="text-xl font-bold mb-2">Get your audit</h3><p class="text-gray-300">Within 48 business hours you get the AI Visibility Audit: what AI engines say, who they recommend instead, the evidence, prioritized fixes and a 60-day plan.</p></li>
-      <li class="glass rounded-xl p-6"><p class="text-blue-300 font-semibold mb-2">Step 3</p><h3 class="text-xl font-bold mb-2">Run the Fix Sprint</h3><p class="text-gray-300">If you want us to do the work, the AEO Fix Sprint carries out the fixes and measures the agreed AI-visibility metrics over 60 days, backed by a full refund if they don&rsquo;t improve measurably.</p></li>
+      <li class="glass rounded-xl p-6"><p class="text-blue-700 font-semibold mb-2">Step 1</p><h3 class="text-xl font-bold mb-2">Send your URL</h3><p class="text-gray-700">Use the consultation form or email techmind@muse.ai. Your website URL is all we need.</p></li>
+      <li class="glass rounded-xl p-6"><p class="text-blue-700 font-semibold mb-2">Step 2</p><h3 class="text-xl font-bold mb-2">Get your audit</h3><p class="text-gray-700">Within 48 business hours you get the AI Visibility Audit: what AI engines say, who they recommend instead, the evidence, prioritized fixes and a 60-day plan.</p></li>
+      <li class="glass rounded-xl p-6"><p class="text-blue-700 font-semibold mb-2">Step 3</p><h3 class="text-xl font-bold mb-2">Run the Fix Sprint</h3><p class="text-gray-700">If you want us to do the work, the AEO Fix Sprint carries out the fixes and measures the agreed AI-visibility metrics over 60 days, backed by a full refund if they don&rsquo;t improve measurably.</p></li>
     </ol></section>
 
     <!-- What AEO is not -->
     <section id="aeo-not" class="py-14 px-6 max-w-6xl mx-auto" aria-labelledby="aeo-not-title"><h2 id="aeo-not-title" class="hero-font text-3xl text-center mb-5">What AEO is not</h2>
-    <div class="glass rounded-xl p-6 max-w-3xl mx-auto"><ul class="text-gray-300 list-disc pl-5 space-y-2"><li>No guaranteed citation, ranking or placement &mdash; the engines decide</li><li>No fake mentions or reviews</li><li>Not a one-time trick &mdash; it is built on real, helpful content</li></ul><p class="text-gray-300 mt-4">Our guarantee is a refund if the agreed visibility metrics don&rsquo;t improve measurably &mdash; never a promise of a specific ranking.</p></div></section>
+    <div class="glass rounded-xl p-6 max-w-3xl mx-auto"><ul class="text-gray-700 list-disc pl-5 space-y-2"><li>No guaranteed citation, ranking or placement &mdash; the engines decide</li><li>No fake mentions or reviews</li><li>Not a one-time trick &mdash; it is built on real, helpful content</li></ul><p class="text-gray-700 mt-4">Our guarantee is a refund if the agreed visibility metrics don&rsquo;t improve measurably &mdash; never a promise of a specific ranking.</p></div></section>
 
     <!-- FAQ -->
     <section id="faq" class="py-14 px-6 max-w-6xl mx-auto" aria-labelledby="faq-title"><h2 id="faq-title" class="hero-font text-3xl text-center mb-5">AEO questions, answered</h2><div class="grid md:grid-cols-1 gap-4 max-w-3xl mx-auto">
-      <div class="glass rounded-xl p-6"><h3 class="text-lg font-bold">What is AEO?</h3><p class="text-gray-300 mt-2">Answer Engine Optimization (AEO) helps AI engines such as ChatGPT, Claude, Grok, Perplexity, Gemini and Google AI answers find, quote, cite and recommend your business. SEO helps you rank in search results; AEO helps you show up in the answer.</p></div>
-      <div class="glass rounded-xl p-6"><h3 class="text-lg font-bold">What do you need from me to start the audit?</h3><p class="text-gray-300 mt-2">Just your website URL and a way to reach you. There is no lengthy setup or questionnaire.</p></div>
-      <div class="glass rounded-xl p-6"><h3 class="text-lg font-bold">How much does the AI Visibility Audit cost?</h3><p class="text-gray-300 mt-2">The first 10 businesses get it free. After that it is $99. It is delivered within 48 business hours.</p></div>
-      <div class="glass rounded-xl p-6"><h3 class="text-lg font-bold">How does the AEO Fix Sprint guarantee work?</h3><p class="text-gray-300 mt-2">The AEO Fix Sprint is $2,000. Before the sprint we agree on the AI-visibility metrics we will measure. If they don&rsquo;t improve measurably within 60 days, you get a full refund. It is a refund promise, not a guaranteed ranking or placement; the engines decide what they cite.</p></div>
-      <div class="glass rounded-xl p-6"><h3 class="text-lg font-bold">Do I need the Fix Sprint after the audit?</h3><p class="text-gray-300 mt-2">No. The audit includes prioritized fixes and a 60-day plan you can carry out yourself. The Fix Sprint is for businesses that want TechMind to do the work.</p></div>
-      <div class="glass rounded-xl p-6"><h3 class="text-lg font-bold">How do I get started?</h3><p class="text-gray-300 mt-2">Request your audit through the <a class="text-blue-300 underline" href="/packages.html#inquiry">TechMind consultation form</a>, or email <a class="text-blue-300 underline" href="mailto:techmind@muse.ai">techmind@muse.ai</a>.</p></div>
+      <div class="glass rounded-xl p-6"><h3 class="text-lg font-bold">What is AEO?</h3><p class="text-gray-700 mt-2">Answer Engine Optimization (AEO) helps AI engines such as ChatGPT, Claude, Grok, Perplexity, Gemini and Google AI answers find, quote, cite and recommend your business. SEO helps you rank in search results; AEO helps you show up in the answer.</p></div>
+      <div class="glass rounded-xl p-6"><h3 class="text-lg font-bold">What do you need from me to start the audit?</h3><p class="text-gray-700 mt-2">Just your website URL and a way to reach you. There is no lengthy setup or questionnaire.</p></div>
+      <div class="glass rounded-xl p-6"><h3 class="text-lg font-bold">How much does the AI Visibility Audit cost?</h3><p class="text-gray-700 mt-2">The first 10 businesses get it free. After that it is $99. It is delivered within 48 business hours.</p></div>
+      <div class="glass rounded-xl p-6"><h3 class="text-lg font-bold">How does the AEO Fix Sprint guarantee work?</h3><p class="text-gray-700 mt-2">The AEO Fix Sprint is $2,000. Before the sprint we agree on the AI-visibility metrics we will measure. If they don&rsquo;t improve measurably within 60 days, you get a full refund. It is a refund promise, not a guaranteed ranking or placement; the engines decide what they cite.</p></div>
+      <div class="glass rounded-xl p-6"><h3 class="text-lg font-bold">Do I need the Fix Sprint after the audit?</h3><p class="text-gray-700 mt-2">No. The audit includes prioritized fixes and a 60-day plan you can carry out yourself. The Fix Sprint is for businesses that want TechMind to do the work.</p></div>
+      <div class="glass rounded-xl p-6"><h3 class="text-lg font-bold">How do I get started?</h3><p class="text-gray-700 mt-2">Request your audit through the <a class="text-blue-700 underline" href="/packages.html#inquiry">TechMind consultation form</a>, or email <a class="text-blue-700 underline" href="mailto:techmind@muse.ai">techmind@muse.ai</a>.</p></div>
     </div></section>
 
     <!-- Contact CTA -->
     <section id="contact" class="py-14 px-6 max-w-6xl mx-auto text-center" aria-labelledby="contact-title">
-    <div class="glass rounded-2xl p-8 border border-blue-500/40"><h2 id="contact-title" class="hero-font text-3xl mb-3">Find out what AI says about your business</h2><p class="text-gray-300 mb-6">Send us your URL. The first 10 businesses get the AI Visibility Audit free.</p>
-      <div class="flex items-center justify-center gap-4 flex-wrap"><a href="/packages.html#inquiry" class="bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-4 rounded-lg text-lg">Get Your Free AI Visibility Audit</a><a href="mailto:techmind@muse.ai" class="border border-gray-500 hover:border-blue-400 text-white font-bold px-8 py-4 rounded-lg text-lg">Email techmind@muse.ai</a></div>
-      <p class="text-gray-400 mt-6">Know a business that should show up in AI answers? <a class="text-blue-300 underline" href="/aeo-agency/referral/">Refer them here</a>. Paul reviews every referral before anyone reaches out.</p>
-      <p class="text-gray-400 mt-6">Also from TechMind: <a class="text-blue-300 underline" href="/#assistant-preview">AI sales assistants</a> that answer fast, qualify leads and follow up once AI sends you buyers.</p>
+    <div class="glass rounded-2xl p-8 border border-blue-500/40"><h2 id="contact-title" class="hero-font text-3xl mb-3">Find out what AI says about your business</h2><p class="text-gray-700 mb-6">Send us your URL. The first 10 businesses get the AI Visibility Audit free.</p>
+      <div class="flex items-center justify-center gap-4 flex-wrap"><a href="/packages.html#inquiry" class="bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-4 rounded-lg text-lg">Get Your Free AI Visibility Audit</a><a href="mailto:techmind@muse.ai" class="border border-gray-300 hover:border-blue-400 text-gray-900 font-bold px-8 py-4 rounded-lg text-lg">Email techmind@muse.ai</a></div>
+      <p class="text-gray-600 mt-6">Know a business that should show up in AI answers? <a class="text-blue-700 underline" href="/aeo-agency/referral/">Refer them here</a>. Paul reviews every referral before anyone reaches out.</p>
+      <p class="text-gray-600 mt-6">Also from TechMind: <a class="text-blue-700 underline" href="/#assistant-preview">AI sales assistants</a> that answer fast, qualify leads and follow up once AI sends you buyers.</p>
     </div></section>
 
     <!-- Footer -->
-    <footer class="p-10 border-t border-gray-800 text-center text-gray-500">
-        <p><a href="mailto:techmind@muse.ai" class="hover:text-blue-400">Contact: techmind@muse.ai</a></p>
-        <p><a href="/" class="hover:text-blue-400">TechMind home</a></p>
+    <footer class="p-10 border-t border-gray-200 text-center text-gray-600">
+        <p><a href="mailto:techmind@muse.ai" class="hover:text-blue-700">Contact: techmind@muse.ai</a></p>
+        <p><a href="/" class="hover:text-blue-700">TechMind home</a></p>
         <p>© 2026 TechMind AI. Sales automation with human oversight.</p>
     </footer>
 </body>
