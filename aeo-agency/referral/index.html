@@ -27,85 +27,83 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
-        body { font-family: 'Inter', sans-serif; background: #050912; color: #e0e0e0; }
+        body { font-family: 'Inter', sans-serif; background: #ffffff; color: #1f2937; }
         .hero-font { font-family: 'Orbitron', sans-serif; }
-        .glass { background: rgba(255, 255, 255, 0.05); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
-        .gradient-text { background: linear-gradient(90deg, #007bff, #00d4ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .tm-aeo-hero { position: relative; isolation: isolate; overflow: hidden; background:
-            radial-gradient(ellipse at 75% 30%, rgba(0,148,255,.26), transparent 46%),
-            radial-gradient(ellipse at 15% 80%, rgba(220,38,38,.16), transparent 48%),
-            linear-gradient(135deg,#040814 0%,#0b1930 50%,#06070e 100%); }
-        .tm-field { width: 100%; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.18); border-radius: .5rem; padding: .7rem .9rem; color: #fff; }
+        .glass { background: #ffffff; border: 1px solid #e5e7eb; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+        .gradient-text { background: linear-gradient(90deg, #1a73e8, #0d47a1); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .google-wordmark { font-family: 'Inter', system-ui, sans-serif; font-weight: 500; font-size: 1.5rem; line-height: 2rem; letter-spacing: -.5px; }
+        .tm-aeo-hero { position: relative; isolation: isolate; overflow: hidden; background: #ffffff; }
+        .tm-field { width: 100%; background: #ffffff; border: 1px solid #d1d5db; border-radius: .5rem; padding: .7rem .9rem; color: #1f2937; }
         .tm-field:focus { outline: 2px solid #3b82f6; outline-offset: 1px; }
         .tm-label { display: block; font-weight: 600; margin-bottom: .35rem; }
         .tm-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
     </style>
 </head>
 <body class="overflow-x-hidden">
-<div style="background:#123a38;color:#fff;text-align:center;padding:10px 16px;font:600 16px/1.5 system-ui,sans-serif">Contact TechMind Solutions: <a href="mailto:techmind@muse.ai" style="color:#8eebc7;text-decoration:underline">techmind@muse.ai</a></div>
+<div style="background:#ffffff;color:#1f2937;text-align:center;padding:10px 16px;font:600 16px/1.5 system-ui,sans-serif;border-bottom:1px solid #e5e7eb">Contact TechMind Solutions: <a href="mailto:techmind@muse.ai" style="color:#1a73e8;text-decoration:underline">techmind@muse.ai</a></div>
     <nav class="p-6 flex justify-between items-center glass sticky top-0 z-50">
-        <a href="/" class="hero-font text-2xl font-bold gradient-text">TECHMIND.IT.COM</a>
+        <a href="/" class="google-wordmark"><span style="color:#4285F4">T</span><span style="color:#EA4335">e</span><span style="color:#FBBC05">c</span><span style="color:#4285F4">h</span><span style="color:#34A853">M</span><span style="color:#EA4335">i</span><span style="color:#FBBC05">n</span><span style="color:#4285F4">d</span><span style="color:#5f6368">.it.com</span></a>
         <div class="space-x-6">
-            <a href="/aeo-agency/" class="hover:text-blue-400 font-semibold">AEO Agency</a><a href="/aeo-agency/#audit" class="hover:text-blue-400">AI Visibility Audit</a>
-            <a href="/aeo-agency/referral/" class="hover:text-blue-400" aria-current="page">Refer a Business</a>
-            <a href="/blog/" class="hover:text-blue-400">Blog</a>
-            <a href="/packages.html#inquiry" class="hover:text-blue-400">Consultation</a>
+            <a href="/aeo-agency/" class="hover:text-blue-700 font-semibold">AEO Agency</a><a href="/aeo-agency/#audit" class="hover:text-blue-700">AI Visibility Audit</a>
+            <a href="/aeo-agency/referral/" class="hover:text-blue-700" aria-current="page">Refer a Business</a>
+            <a href="/blog/" class="hover:text-blue-700">Blog</a>
+            <a href="/packages.html#inquiry" class="hover:text-blue-700">Consultation</a>
         </div>
     </nav>
 
     <section class="tm-aeo-hero text-center px-6 pt-16 pb-12" aria-labelledby="page-title">
-        <p class="text-blue-300 uppercase tracking-wide text-sm mb-4">TechMind AEO Agency</p>
+        <p class="text-blue-700 uppercase tracking-wide text-sm mb-4">TechMind AEO Agency</p>
         <h1 id="page-title" class="hero-font text-3xl md:text-5xl mb-5">Refer a business</h1>
-        <p class="text-gray-300 max-w-2xl mx-auto text-lg">Know a business that should be showing up when people ask ChatGPT, Claude, Grok, Perplexity, Gemini or Google AI for a recommendation? Tell us about them below.</p>
+        <p class="text-gray-700 max-w-2xl mx-auto text-lg">Know a business that should be showing up when people ask ChatGPT, Claude, Grok, Perplexity, Gemini or Google AI for a recommendation? Tell us about them below.</p>
     </section>
 
     <section id="referral" class="py-12 px-6 max-w-3xl mx-auto" aria-labelledby="form-title">
       <div class="glass rounded-2xl p-6 md:p-8 border border-blue-500/40">
         <h2 id="form-title" class="hero-font text-2xl mb-2">Referral details</h2>
-        <p class="text-gray-300 mb-6">For existing clients and partners. Paul reviews every referral personally. Nobody contacts the business you refer until he has reviewed it.</p>
+        <p class="text-gray-700 mb-6">For existing clients and partners. Paul reviews every referral personally. Nobody contacts the business you refer until he has reviewed it.</p>
 
         <div id="notion-form-block" class="hidden mb-8">
           <a id="notion-form-link" href="#" target="_blank" rel="noopener" class="inline-block bg-red-600 hover:bg-red-700 text-white font-bold px-6 py-3 rounded-lg">Open the referral form</a>
-          <p class="text-sm text-gray-400 mt-3">The form opens in a new tab. Prefer email? Use the form below instead.</p>
+          <p class="text-sm text-gray-600 mt-3">The form opens in a new tab. Prefer email? Use the form below instead.</p>
         </div>
 
         <form id="referral-form" novalidate>
           <div class="tm-hp" aria-hidden="true"><label>Company fax<input name="fax" id="ref-fax" tabindex="-1" autocomplete="off"></label></div>
           <fieldset class="mb-6">
-            <legend class="text-blue-300 font-semibold mb-3">About you</legend>
+            <legend class="text-blue-700 font-semibold mb-3">About you</legend>
             <div class="grid md:grid-cols-2 gap-4">
               <div><label class="tm-label" for="ref-name">Your name</label><input class="tm-field" id="ref-name" name="referrer_name" maxlength="120" required autocomplete="name"></div>
               <div><label class="tm-label" for="ref-email">Your email</label><input class="tm-field" id="ref-email" name="referrer_email" type="email" maxlength="254" required autocomplete="email"></div>
             </div>
           </fieldset>
           <fieldset class="mb-6">
-            <legend class="text-blue-300 font-semibold mb-3">The business you&rsquo;re referring</legend>
+            <legend class="text-blue-700 font-semibold mb-3">The business you&rsquo;re referring</legend>
             <div class="grid md:grid-cols-2 gap-4">
               <div class="md:col-span-2"><label class="tm-label" for="ref-business">Business name</label><input class="tm-field" id="ref-business" name="business_name" maxlength="160" required autocomplete="off"></div>
               <div><label class="tm-label" for="ref-contact">Contact name</label><input class="tm-field" id="ref-contact" name="contact_name" maxlength="120" required autocomplete="off"></div>
               <div><label class="tm-label" for="ref-contact-reach">Contact email or phone</label><input class="tm-field" id="ref-contact-reach" name="contact_email_or_phone" maxlength="254" required autocomplete="off"></div>
-              <div class="md:col-span-2"><label class="tm-label" for="ref-website">Website <span class="text-gray-400 font-normal">(optional)</span></label><input class="tm-field" id="ref-website" name="website" type="url" maxlength="300" placeholder="https://" autocomplete="off"></div>
+              <div class="md:col-span-2"><label class="tm-label" for="ref-website">Website <span class="text-gray-600 font-normal">(optional)</span></label><input class="tm-field" id="ref-website" name="website" type="url" maxlength="300" placeholder="https://" autocomplete="off"></div>
               <div class="md:col-span-2"><label class="tm-label" for="ref-need">What do they need?</label><textarea class="tm-field" id="ref-need" name="need" rows="4" maxlength="1200" required placeholder="A sentence or two is plenty."></textarea></div>
             </div>
           </fieldset>
-          <label class="flex items-start gap-3 mb-6"><input type="checkbox" id="ref-consent" name="consent" required class="mt-1 h-5 w-5"><span class="text-gray-300">I have this person&rsquo;s OK to share their contact details with TechMind.</span></label>
+          <label class="flex items-start gap-3 mb-6"><input type="checkbox" id="ref-consent" name="consent" required class="mt-1 h-5 w-5"><span class="text-gray-700">I have this person&rsquo;s OK to share their contact details with TechMind.</span></label>
           <button type="submit" class="bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-3 rounded-lg text-lg">Send referral</button>
-          <p id="ref-status" class="mt-4 text-gray-200" role="status" aria-live="polite"></p>
+          <p id="ref-status" class="mt-4 text-gray-700" role="status" aria-live="polite"></p>
         </form>
 
         <div id="ref-fallback" class="hidden mt-6">
-          <p class="text-gray-300 mb-2">If no email window opened, copy the details below and email them to <a class="text-blue-300 underline" href="mailto:techmind@muse.ai">techmind@muse.ai</a>:</p>
+          <p class="text-gray-700 mb-2">If no email window opened, copy the details below and email them to <a class="text-blue-700 underline" href="mailto:techmind@muse.ai">techmind@muse.ai</a>:</p>
           <textarea id="ref-copy" class="tm-field text-sm" rows="9" readonly></textarea>
-          <button type="button" id="ref-copy-btn" class="mt-3 border border-gray-500 hover:border-blue-400 px-5 py-2 rounded-lg">Copy details</button>
+          <button type="button" id="ref-copy-btn" class="mt-3 border border-gray-300 hover:border-blue-400 px-5 py-2 rounded-lg">Copy details</button>
         </div>
       </div>
-      <p class="text-sm text-gray-400 mt-6 text-center">Please don&rsquo;t include passwords or private customer records. Questions? Email TechMind Solutions at <a class="text-blue-300 underline" href="mailto:techmind@muse.ai">techmind@muse.ai</a>.</p>
-      <p class="text-center mt-4"><a class="text-blue-300 underline" href="/aeo-agency/">&larr; Back to the AEO agency page</a></p>
+      <p class="text-sm text-gray-600 mt-6 text-center">Please don&rsquo;t include passwords or private customer records. Questions? Email TechMind Solutions at <a class="text-blue-700 underline" href="mailto:techmind@muse.ai">techmind@muse.ai</a>.</p>
+      <p class="text-center mt-4"><a class="text-blue-700 underline" href="/aeo-agency/">&larr; Back to the AEO agency page</a></p>
     </section>
 
-    <footer class="p-10 border-t border-gray-800 text-center text-gray-500">
-        <p><a href="mailto:techmind@muse.ai" class="hover:text-blue-400">Contact: techmind@muse.ai</a></p>
-        <p><a href="/" class="hover:text-blue-400">TechMind home</a> &middot; <a href="/aeo-agency/" class="hover:text-blue-400">AEO Agency</a></p>
+    <footer class="p-10 border-t border-gray-200 text-center text-gray-600">
+        <p><a href="mailto:techmind@muse.ai" class="hover:text-blue-700">Contact: techmind@muse.ai</a></p>
+        <p><a href="/" class="hover:text-blue-700">TechMind home</a> &middot; <a href="/aeo-agency/" class="hover:text-blue-700">AEO Agency</a></p>
         <p>&copy; 2026 TechMind AI. Sales automation with human oversight.</p>
     </footer>
 
