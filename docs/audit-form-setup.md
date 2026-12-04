@@ -63,6 +63,19 @@ The first real run is also the check on FormBold's response format. If it logs `
 - FormBold Free: 250 submissions/month and a 30-day archive. No custom thank-you page, so a visitor with JavaScript off sees FormBold's default thank-you page.
 - Privacy: the form shows no privacy or consent text. Add whatever notice you want before going live.
 
+## Free-audit opt-in page (`/free-audit/`, draft, not live)
+
+A second form, `free-audit/index.html` (script: `free-audit/optin.js`), collects name, email, business website, business type and an optional "What do you want AI to recommend you for?". It uses the same FormBold form and the same Notion sync as above.
+
+- **Form ID:** replace `FORM_ID` in the form's `action` in `free-audit/index.html` (same ID as the other form). While the placeholder is there the page shows "not connected yet" and sends nothing.
+- **Thank-you state:** after a successful submit the form is hidden and the thank-you text plus the $499 Full Audit and $2,000 Fix Sprint offers appear on the same page.
+- **Attribution:** `utm_source`, `utm_medium`, `utm_campaign`, the referrer (no query string) and the landing path are filled from the URL. Share `https://techmind.it.com/free-audit/?utm_source=x` (or `reddit`, `call`) to tell channels apart. With no `utm_source` the value is `website-optin`.
+- **Notion:** `scripts/sync-leads.mjs` writes Contact Name, Niche (mapped from business type) and Notes (source, tracking, business type, the "recommend" answer). Source stays "Website form". Older `/aeo-agency/` submissions are handled exactly as before.
+- **Box CSV (optional, run by hand):** `FORMBOLD_API_TOKEN=... FORMBOLD_FORM_ID=... node scripts/export-leads-csv.mjs` appends new rows to `/home/box/agency/crm/leads.csv` with source `website-optin`, deduped by submission id. Add `--dry-run` first. Use `--env-file <private file>` to keep the token out of your shell history. Never commit the CSV.
+- **Email notification:** a FormBold dashboard setting (Form Setup > Email), not code. Add `d5jygddg@mail.grokbot.com` as a notification recipient there.
+- **Not in the nav or sitemap** until Paul approves publishing.
+- **Tests:** `node scripts/test-optin.cjs` and `node scripts/test-sync-leads.mjs`.
+
 ## Using Formspree instead (paid)
 
 Formspree needs the **Professional** plan or higher for API access. Then:
