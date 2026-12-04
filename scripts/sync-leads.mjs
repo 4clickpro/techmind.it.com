@@ -173,11 +173,26 @@ async function file() {
   };
 }
 
-const ADAPTERS = { formbold, formspree, file };
+export const ADAPTERS = { formbold, formspree, file };
 
 /* ---------- lead normalization ---------- */
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+// Collapse whitespace/newlines and cap the length (values go into one Notion text field).
+const oneLine = (value, max) => String(value || '').replace(/\s+/g, ' ').trim().slice(0, max);
+
+// Notion "Niche" select options: B2B SaaS, Professional Services, E-commerce, Agency, Other.
+// The page's business-type labels map onto them; the exact label is always kept in Notes.
+export function nicheFor(businessType) {
+  const t = String(businessType || '').toLowerCase();
+  if (!t) return '';
+  if (t.includes('software') || t.includes('saas')) return 'B2B SaaS';
+  if (t.includes('b2b') || t.includes('consultant') || t.includes('professional')) return 'Professional Services';
+  if (t.includes('store') || t.includes('e-commerce') || t.includes('ecommerce')) return 'E-commerce';
+  if (t.includes('agency')) return 'Agency';
+  return 'Other';
+}
 
 export function normalizeWebsite(raw) {
   let value = String(raw || '').trim();
@@ -206,6 +221,9 @@ export function toLead(submission) {
   if (!EMAIL_RE.test(email) || email.length > 254) return { skip: 'invalid email' };
   const website = normalizeWebsite(pick(f, ['website_url', 'website', 'url']));
   if (!website) return { skip: 'invalid website' };
+  // Optional fields from the /free-audit/ opt-in page. Older submissions (the
+  // /aeo-agency/ form) do not have them and are handled exactly as before.
+  const text = (names, max) => oneLine(pick(f, names), max);
   return {
     lead: {
       id: submission.id,
@@ -213,6 +231,15 @@ export function toLead(submission) {
       email,
       website,
       dedupeKey: `${email.toLowerCase()}|${websiteKey(website)}`,
+      name: text(['name', 'full_name'], 100),
+      businessType: text(['business_type'], 100),
+      recommendFor: text(['recommend_for'], 500),
+      source: text(['source'], 60),
+      utmSource: text(['utm_source'], 100),
+      utmMedium: text(['utm_medium'], 100),
+      utmCampaign: text(['utm_campaign'], 100),
+      referrer: text(['referrer'], 200),
+      landingPath: text(['landing_path'], 200),
     },
   };
 }
@@ -231,8 +258,31 @@ function submittedLabel(date) {
   return `${ct} (${date.toISOString()})`;
 }
 
+export function leadNotes(lead) {
+  const optin = Boolean(lead.name || lead.businessType || lead.recommendFor || lead.source || lead.utmSource);
+  if (!optin) {
+    // Original /aeo-agency/ form: unchanged wording.
+    return `Submitted via the website free-audit form. Submitted: ${submittedLabel(lead.createdAt)}. ${ID_PREFIX}${lead.id}`;
+  }
+  // Opt-in page: the submission id comes first so a long free-text answer can never push it out of the field.
+  const parts = [
+    `Submitted via the website free-audit opt-in page. Submitted: ${submittedLabel(lead.createdAt)}. ${ID_PREFIX}${lead.id}.`,
+    `Source: ${lead.source || 'website-optin'}.`,
+  ];
+  const tracking = [
+    ['utm_source', lead.utmSource], ['utm_medium', lead.utmMedium], ['utm_campaign', lead.utmCampaign],
+    ['referrer', lead.referrer], ['landing', lead.landingPath],
+  ].filter(([, v]) => v).map(([k, v]) => `${k}=${v}`);
+  if (tracking.length) parts.push(`Tracking: ${tracking.join(', ')}.`);
+  if (lead.name) parts.push(`Name: ${lead.name}.`);
+  if (lead.businessType) parts.push(`Business type: ${lead.businessType}.`);
+  if (lead.recommendFor) parts.push(`Wants AI to recommend them for: ${lead.recommendFor}`);
+  return parts.join(' ');
+}
+
 export function leadToNotionProperties(lead) {
   const host = new URL(lead.website).hostname.replace(/^www\./, '');
+  const niche = nicheFor(lead.businessType);
   return {
     Name: { title: richText(host || lead.email) },
     'Handle/Email': { rich_text: richText(lead.email) },
@@ -240,11 +290,9 @@ export function leadToNotionProperties(lead) {
     Source: { select: { name: SOURCE_NAME } },
     Stage: { status: { name: STAGE_NEW } },
     'Next Action': { rich_text: richText(NEXT_ACTION) },
-    Notes: {
-      rich_text: richText(
-        `Submitted via the website free-audit form. Submitted: ${submittedLabel(lead.createdAt)}. ${ID_PREFIX}${lead.id}`,
-      ),
-    },
+    ...(lead.name ? { 'Contact Name': { rich_text: richText(lead.name) } } : {}),
+    ...(niche ? { Niche: { select: { name: niche } } } : {}),
+    Notes: { rich_text: richText(leadNotes(lead)) },
   };
 }
 
