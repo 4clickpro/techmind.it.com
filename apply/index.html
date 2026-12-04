@@ -5,12 +5,26 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Redirecting… — TechMind</title>
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="refresh" content="0; url=https://go.mypartner.io/business-financing/?ref=001jB00000864IrQAI">
 <link rel="canonical" href="https://go.mypartner.io/business-financing/?ref=001jB00000864IrQAI">
-<script>location.replace("https://go.mypartner.io/business-financing/?ref=001jB00000864IrQAI");</script>
 <style>body{font-family:system-ui,-apple-system,sans-serif;background:#fff;color:#1f2937;text-align:center;padding:20vh 20px;margin:0}a{color:#1a73e8}</style>
 </head>
 <body>
-<p>Redirecting… If you are not redirected, <a href="https://go.mypartner.io/business-financing/?ref=001jB00000864IrQAI" rel="sponsored nofollow">continue here</a>.</p>
+<p>Redirecting… If you are not redirected, <a id="continue" href="https://go.mypartner.io/business-financing/?ref=001jB00000864IrQAI" rel="sponsored nofollow">continue here</a>.</p>
+<script>
+(function () {
+  var dest = new URL("https://go.mypartner.io/business-financing/?ref=001jB00000864IrQAI");
+  var src = new URL(window.location.href);
+  ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"].forEach(function (key) {
+    var val = src.searchParams.get(key);
+    if (val) dest.searchParams.set(key, val);
+  });
+  var href = dest.toString();
+  var link = document.getElementById("continue");
+  if (link) link.href = href;
+  var canon = document.querySelector("link[rel=canonical]");
+  if (canon) canon.setAttribute("href", href);
+  window.location.replace(href);
+})();
+</script>
 </body>
 </html>

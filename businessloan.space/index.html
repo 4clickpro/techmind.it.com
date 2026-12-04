@@ -257,6 +257,29 @@
   ]
 }
 </script>
+<!-- GoatCounter: free, no-cookie analytics. No paid plan required.
+     Paul: create a free account at https://www.goatcounter.com, add a site for techmind.it.com,
+     then replace PAUL_GOATCOUNTER_SITE below with the site code (the subdomain, e.g. techmind).
+     Until that placeholder is replaced, this page sends no analytics. -->
+<script>
+(function () {
+  var site = "PAUL_GOATCOUNTER_SITE";
+  window.blsGoatcounterSite = site;
+  window.blsTrack = function (eventPath, title) {
+    if (!site || site === "PAUL_GOATCOUNTER_SITE") return;
+    if (window.goatcounter && typeof window.goatcounter.count === "function") {
+      window.goatcounter.count({ path: eventPath, title: title || eventPath, event: true });
+    }
+  };
+  if (site && site !== "PAUL_GOATCOUNTER_SITE") {
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://gc.zgo.at/count.js";
+    s.setAttribute("data-goatcounter", "https://" + site + ".goatcounter.com/count");
+    document.head.appendChild(s);
+  }
+})();
+</script>
 </head>
 <body>
 
@@ -272,7 +295,7 @@
       <a href="#faq">FAQ</a>
       <a href="https://techmind.it.com/">TechMind</a>
     </nav>
-    <a class="btn btn-primary btn-sm" href="/apply/" target="_blank" rel="noopener">Check My Options →</a>
+    <a class="btn btn-primary btn-sm" href="/apply/?utm_source=businessloan_space&amp;utm_medium=referral&amp;utm_campaign=business_loan_qualify&amp;utm_content=header" target="_blank" rel="noopener">Check My Options →</a>
   </div>
 </header>
 
@@ -287,7 +310,7 @@
           <p class="lead">No minimum FICO to apply — most top options start at 660. If you’ve been in business at least 4 months and do $10,000+ a month in gross sales, you may qualify for business financing — with funding as fast as the same day for qualified businesses. The application starts in about 15 seconds.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#qualify">Answer 4 Quick Questions ↓</a>
-            <a class="btn btn-outline" href="/apply/" target="_blank" rel="noopener">Go Straight to Application →</a>
+            <a class="btn btn-outline" href="/apply/?utm_source=businessloan_space&amp;utm_medium=referral&amp;utm_campaign=business_loan_qualify&amp;utm_content=hero" target="_blank" rel="noopener">Go Straight to Application →</a>
           </div>
           <p class="micro">I’m Paul Webb — I help owners check their options fast. The application itself starts in <strong>about 15 seconds</strong> and goes straight to my secure application. No fee on this page to check.</p>
 
@@ -364,7 +387,7 @@
             <h3 id="resultTitle">You look like a strong fit</h3>
             <p class="funnel-sub" id="resultText" style="font-size:16px;color:var(--muted)">Based on your answers, you meet the headline criteria for my application. Continue to see your real options — final eligibility and terms are decided there.</p>
             <div class="summary" id="summaryBox"></div>
-            <a class="btn btn-primary btn-lg" href="/apply/" target="_blank" rel="noopener">Continue to My Application →</a>
+            <a class="btn btn-primary btn-lg" href="/apply/?utm_source=businessloan_space&amp;utm_medium=referral&amp;utm_campaign=business_loan_qualify&amp;utm_content=quick_check" target="_blank" rel="noopener">Continue to My Application →</a>
             <p class="micro" style="margin-top:12px">You’ll go straight to <strong>my application</strong> to finish. That’s where you enter your details — not here.</p>
             <button class="back-btn" id="restartBtn">↺ Start over</button>
           </div>
@@ -473,7 +496,7 @@
           <p class="funnel-sub" id="astResultText" style="font-size:16px;color:var(--muted)"></p>
           <p class="ast-note" id="astCreditNote"></p>
           <div class="summary" id="astSummaryBox"></div>
-          <a class="btn btn-primary btn-lg" href="/apply/" target="_blank" rel="noopener">Continue to My Application &rarr;</a>
+          <a class="btn btn-primary btn-lg" href="/apply/?utm_source=businessloan_space&amp;utm_medium=referral&amp;utm_campaign=business_loan_qualify&amp;utm_content=guided_check" target="_blank" rel="noopener">Continue to My Application &rarr;</a>
           <p class="micro" style="margin-top:12px">You&rsquo;ll go straight to <strong>my application</strong> to finish. That&rsquo;s where you enter your details &mdash; not here.</p>
           <button class="back-btn" id="astRestartBtn">&#8635; Start over</button>
         </div>
@@ -490,10 +513,13 @@
         <p>Want a quick call back about your funding check? Leave your number and Paul Webb&rsquo;s assistant from TechMind will call you back.</p>
       </div>
       <div class="funnel">
-        <form class="cb-form" action="https://formsubmit.co/techmind@muse.ai" method="POST">
+        <form class="cb-form" action="https://formsubmit.co/4clickpro@gmail.com" method="POST">
+          <!-- Form recipient changed from techmind@muse.ai to the Gmail inbox Paul reads (4clickpro@gmail.com). Visible mailto contacts are unchanged. After Paul approves and the first submission arrives, he must click FormSubmit's one-time activation email. Optional later: replace this email action with a FormSubmit hashed endpoint (formsubmit.co/e/random-id) so the address is not in the page source. Do not invent a hash. -->
           <input type="hidden" name="_subject" value="TechMind callback request &mdash; business funding">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_captcha" value="false">
+          <input type="hidden" name="_next" value="https://www.techmind.it.com/businessloan.space/?callback=sent#callback">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;height:0;width:0;opacity:0">
           <div class="cb-field">
             <label for="cb-name">Your name</label>
             <input id="cb-name" name="name" type="text" autocomplete="name" required>
@@ -626,7 +652,7 @@
       <div class="final">
         <h2>Ready to see what you qualify for?</h2>
         <p>Answer the 4 questions at the top, or go straight to the application. Either way, you’ll know where you stand a lot faster than waiting on a bank.</p>
-        <a class="btn btn-gold btn-lg" href="/apply/" target="_blank" rel="noopener">Check My Funding Options →</a>
+        <a class="btn btn-gold btn-lg" href="/apply/?utm_source=businessloan_space&amp;utm_medium=referral&amp;utm_campaign=business_loan_qualify&amp;utm_content=final_cta" target="_blank" rel="noopener">Check My Funding Options →</a>
         <p class="micro" style="margin-top:14px">4+ months in business &nbsp;•&nbsp; $10,000+ monthly gross sales &nbsp;•&nbsp; Application starts in ~15 seconds</p>
       </div>
     </div>
@@ -637,7 +663,7 @@
   <div class="wrap">
     <div style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:8px">
       <a class="brand" href="#top" style="font-size:17px">businessloan<span>.space</span></a>
-      <a href="/apply/" target="_blank" rel="noopener">Go to the financing application →</a>
+      <a href="/apply/?utm_source=businessloan_space&amp;utm_medium=referral&amp;utm_campaign=business_loan_qualify&amp;utm_content=footer" target="_blank" rel="noopener">Go to the financing application →</a>
     </div>
     <div class="disclaimer">
       <p>* Same-day funding is possible for qualified businesses and is not guaranteed. All financing is subject to application, review, and approval. Amounts, rates, and terms vary by business profile and product, and are disclosed in your offer — review them in full before accepting.</p>
@@ -648,7 +674,7 @@
 </footer>
 
 <div class="sticky-cta" id="stickyCta">
-  <a href="/apply/" target="_blank" rel="noopener">Check My Funding Options →</a>
+  <a href="/apply/?utm_source=businessloan_space&amp;utm_medium=referral&amp;utm_campaign=business_loan_qualify&amp;utm_content=sticky_bar" target="_blank" rel="noopener">Check My Funding Options →</a>
 </div>
 
 <script>
@@ -811,6 +837,38 @@
   }
   window.addEventListener('scroll', onScroll, { passive:true });
   onScroll();
+})();
+</script>
+
+<script>
+(function () {
+  document.querySelectorAll('a[href*="/apply"]').forEach(function (a) {
+    a.addEventListener("click", function () {
+      var href = a.getAttribute("href") || "";
+      var content = "apply";
+      try {
+        var u = new URL(href, window.location.href);
+        content = u.searchParams.get("utm_content") || "apply";
+      } catch (e) {}
+      if (window.blsTrack) window.blsTrack("bls-apply-click/" + content, "Partner apply click: " + content);
+    });
+  });
+  var form = document.querySelector("form.cb-form");
+  if (!form) return;
+  form.addEventListener("submit", function () {
+    if (window.blsTrack) window.blsTrack("bls-callback-submit", "Callback form submit");
+  });
+  if (/[?&]callback=sent(?:&|$)/.test(window.location.search)) {
+    var note = document.createElement("p");
+    note.className = "micro";
+    note.setAttribute("role", "status");
+    note.style.background = "var(--green-soft)";
+    note.style.padding = "12px 14px";
+    note.style.borderRadius = "12px";
+    note.style.marginBottom = "14px";
+    note.textContent = "Thanks — we received your callback request and will be in touch.";
+    form.parentNode.insertBefore(note, form);
+  }
 })();
 </script>
 </body>
