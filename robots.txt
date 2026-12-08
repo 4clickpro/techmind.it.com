@@ -27,4 +27,4 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
-Sitemap: https://techmind.it.com/sitemap.xml
+Sitemap: https://www.techmind.it.com/sitemap.xml
