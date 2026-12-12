@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Submit Your AI Visibility Audit Details | TechMind</title>
+  <meta name="description" content="After purchasing a TechMind AI Visibility Audit, securely submit your business website and contact details so TechMind can begin the audit.">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://www.techmind.it.com/aeo-agency/audit-intake/">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    body{font-family:Inter,system-ui,sans-serif;background:#fff;color:#1f2937}
+    .hero-font{font-family:Orbitron,system-ui,sans-serif}
+    .glass{background:#fff;border:1px solid #e5e7eb;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+    .field{width:100%;border:1px solid #d1d5db;border-radius:.5rem;padding:.75rem .9rem;background:#fff;color:#1f2937}
+    .field:focus{outline:2px solid #3b82f6;outline-offset:1px}
+    label{display:block;font-weight:600;margin-bottom:.35rem}
+    .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+  </style>
+</head>
+<body>
+  <div class="text-center p-3 border-b border-gray-200 font-semibold">TechMind Solutions · <a class="text-blue-700 underline" href="mailto:techmind@muse.ai">techmind@muse.ai</a></div>
+  <nav class="p-5 flex flex-wrap justify-between items-center border-b border-gray-200">
+    <a href="/" class="hero-font font-bold text-xl">TechMind</a>
+    <div class="flex gap-4 text-sm"><a class="text-blue-700 underline" href="/aeo-agency/">AEO Agency</a><a class="text-blue-700 underline" href="/privacy/">Privacy</a></div>
+  </nav>
+  <main class="max-w-3xl mx-auto px-5 py-12">
+    <p class="text-blue-700 uppercase tracking-wide text-sm font-semibold mb-3">AI Visibility Audit · Customer intake</p>
+    <h1 class="hero-font text-3xl md:text-4xl mb-4">Submit your audit details</h1>
+    <p class="text-gray-700 text-lg mb-6">If you have just paid for the $99 AI Visibility Audit through PayPal, complete this short form so we know which business to review. TechMind will match your request to the PayPal payment and confirm by email before work begins.</p>
+    <div class="glass rounded-2xl p-6 md:p-8">
+      <form id="audit-intake" novalidate>
+        <div class="hp" aria-hidden="true"><label>Company website<input name="website" id="hp-website" tabindex="-1" autocomplete="off"></label></div>
+        <div class="grid md:grid-cols-2 gap-5">
+          <div><label for="name">Your name *</label><input class="field" id="name" name="name" maxlength="120" autocomplete="name" required></div>
+          <div><label for="email">Email address *</label><input class="field" id="email" name="email" type="email" maxlength="254" autocomplete="email" required></div>
+          <div><label for="business">Business name *</label><input class="field" id="business" name="business" maxlength="160" autocomplete="organization" required></div>
+          <div><label for="phone">Phone (optional)</label><input class="field" id="phone" name="phone" type="tel" maxlength="40" autocomplete="tel"></div>
+          <div class="md:col-span-2"><label for="site-url">Business website URL *</label><input class="field" id="site-url" name="site_url" type="url" maxlength="500" placeholder="https://example.com" required></div>
+          <div class="md:col-span-2"><label for="transaction">PayPal transaction ID (optional)</label><input class="field" id="transaction" maxlength="120" autocomplete="off" placeholder="Copy the transaction ID from your PayPal receipt"></div>
+          <div class="md:col-span-2"><label for="notes">Anything we should know? (optional)</label><textarea class="field" id="notes" rows="4" maxlength="1200" placeholder="Tell us your main products, services, or service area. Do not include passwords, private customer records, or confidential data."></textarea></div>
+        </div>
+        <button id="submit-button" type="submit" class="mt-6 bg-blue-700 hover:bg-blue-800 disabled:opacity-60 text-white font-bold px-7 py-3 rounded-lg">Submit audit details</button>
+        <p id="form-status" class="mt-4 text-gray-700" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <div class="mt-6 text-sm text-gray-600 space-y-2">
+      <p><strong>What happens next:</strong> TechMind checks the payment, reviews your website, and emails the audit. The stated delivery target is within 48 business hours after payment and complete details are confirmed.</p>
+      <p>Do not send passwords, payment-card numbers, private keys, or sensitive customer records. PayPal handles payment details; TechMind does not collect your card or bank information.</p>
+      <p>Questions? Email <a class="text-blue-700 underline" href="mailto:techmind@muse.ai">techmind@muse.ai</a>. See our <a class="text-blue-700 underline" href="/privacy/">Privacy Policy</a>.</p>
+      <p><a class="text-blue-700 underline" href="/aeo-agency/">← Back to TechMind AEO Agency</a></p>
+    </div>
+  </main>
+  <footer class="border-t border-gray-200 text-center text-gray-600 p-8 text-sm">© 2026 TechMind · <a class="text-blue-700 underline" href="/">Home</a> · <a class="text-blue-700 underline" href="/terms/">Terms</a></footer>
+<script>
+(function(){
+  const ENDPOINT="https://script.google.com/macros/s/AKfycbymav3yMRgB97pOr75kzGj1z2BQ5aiZ4CAkXLvrGew0QTwGg20QHpOPPtI_g-xuwOna/exec";
+  const form=document.getElementById("audit-intake");
+  const status=document.getElementById("form-status");
+  const button=document.getElementById("submit-button");
+  form.addEventListener("submit",async function(event){
+    event.preventDefault();
+    if(document.getElementById("hp-website").value)return;
+    if(!form.reportValidity())return;
+    const params=new URLSearchParams({
+      name:document.getElementById("name").value.trim(),
+      email:document.getElementById("email").value.trim(),
+      phone:document.getElementById("phone").value.trim(),
+      business:document.getElementById("business").value.trim(),
+      package:"AI Visibility Audit - Paid",
+      website:document.getElementById("site-url").value.trim(),
+      workflow:"Paid AI Visibility Audit intake. PayPal transaction ID: "+(document.getElementById("transaction").value.trim()||"Not provided")+". Additional notes: "+(document.getElementById("notes").value.trim()||"None")
+    });
+    button.disabled=true;
+    status.textContent="Submitting your audit details…";
+    try{
+      await fetch(ENDPOINT,{method:"POST",mode:"no-cors",body:params});
+      status.textContent="Your browser has submitted the details for processing. TechMind will verify the PayPal payment and email you to confirm the audit. If you do not receive a reply, contact techmind@muse.ai.";
+      form.reset();
+    }catch(error){
+      status.textContent="We could not submit the form. Please email techmind@muse.ai with your business name, website URL, and PayPal transaction ID. Do not email passwords or card details.";
+    }finally{button.disabled=false;}
+  });
+})();
+</script>
+</body>
+</html>
